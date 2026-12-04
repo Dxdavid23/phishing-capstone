@@ -1,0 +1,36 @@
+{
+  "link_mismatch": "skipped, no anchor tags in the files",
+  "emails_with_anchor_tag": {
+    "0": 0,
+    "1": 0
+  },
+  "emails_with_any_url_in_body": {
+    "0": 3549,
+    "1": 192
+  },
+  "ip_or_short_url": {
+    "0": 8,
+    "1": 9
+  },
+  "sensitive_info": {
+    "0": 24,
+    "1": 407
+  },
+  "urgency": {
+    "0": 114,
+    "1": 271
+  },
+  "threat": {
+    "0": 14,
+    "1": 141
+  },
+  "generic_greeting": {
+    "0": 0,
+    "1": 190
+  },
+  "reply_to": "no Reply-To column; indicator skipped",
+  "n_per_class": {
+    "0": 4091,
+    "1": 1565
+  }
+}

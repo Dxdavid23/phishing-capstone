@@ -1,0 +1,473 @@
+{
+  "files": {
+    "Nazario.csv": "b8fbc4158fbdfaff1ed98584c43d72e283c6352d7ade4d457d34c1d79488d184",
+    "SpamAssasin.csv": "3bfe8f8abff89f69a98456be50413c2fcb20a476141116dd84ee1507b980c00e"
+  },
+  "nazario_rows": 1565,
+  "nazario_labels": {
+    "1": 1565
+  },
+  "spamassassin_rows": 5809,
+  "spamassassin_labels": {
+    "0": 4091,
+    "1": 1718
+  },
+  "columns_nazario": [
+    "sender",
+    "receiver",
+    "date",
+    "subject",
+    "body",
+    "urls",
+    "label",
+    "source"
+  ],
+  "columns_spamassassin": [
+    "sender",
+    "receiver",
+    "date",
+    "subject",
+    "body",
+    "label",
+    "urls",
+    "source"
+  ],
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "platform": "Linux-6.18.44-fc-v1157-x86_64-with-glibc2.39",
+    "git_commit": "c57e2bd05638205a54771695414a4d64ecc1fedf",
+    "rules_json_sha256": "a494f09c06fcdb8240643c469cff8c3ef88b9b906f9cd32f0837a6e49f11b2bc",
+    "time_utc": "2026-12-03T19:43:26+00:00"
+  },
+  "dedup": {
+    "exact_definition": "same subject + body after lowercasing and collapsing whitespace",
+    "exact_removed": {
+      "1": 13,
+      "0": 1
+    },
+    "near_cutoff": 0.95,
+    "near_removed": {
+      "1": 126,
+      "0": 52
+    },
+    "near_pairs_with_different_labels": 0,
+    "before": {
+      "0": 4091,
+      "1": 1565
+    },
+    "after": {
+      "0": 4038,
+      "1": 1426
+    }
+  },
+  "top_phishing_tokens": [
+    [
+      "your",
+      8.764
+    ],
+    [
+      "account",
+      7.408
+    ],
+    [
+      "jose",
+      5.993
+    ],
+    [
+      "monkey",
+      5.799
+    ],
+    [
+      "utf",
+      4.973
+    ],
+    [
+      "please",
+      4.812
+    ],
+    [
+      "dear",
+      4.214
+    ],
+    [
+      "update",
+      3.794
+    ],
+    [
+      "email",
+      3.644
+    ],
+    [
+      "payment",
+      3.532
+    ],
+    [
+      "view",
+      3.496
+    ],
+    [
+      "document",
+      3.045
+    ],
+    [
+      "de",
+      3.045
+    ],
+    [
+      "2022",
+      3.031
+    ],
+    [
+      "our",
+      2.968
+    ],
+    [
+      "2016",
+      2.962
+    ],
+    [
+      "you",
+      2.942
+    ],
+    [
+      "below",
+      2.922
+    ],
+    [
+      "bank",
+      2.766
+    ],
+    [
+      "customer",
+      2.749
+    ],
+    [
+      "kindly",
+      2.668
+    ],
+    [
+      "paypal",
+      2.65
+    ],
+    [
+      "attached",
+      2.638
+    ],
+    [
+      "important",
+      2.567
+    ],
+    [
+      "click",
+      2.511
+    ],
+    [
+      "service",
+      2.496
+    ],
+    [
+      "regards",
+      2.479
+    ],
+    [
+      "en",
+      2.458
+    ],
+    [
+      "usaa",
+      2.419
+    ],
+    [
+      "security",
+      2.411
+    ],
+    [
+      "thank",
+      2.41
+    ],
+    [
+      "notification",
+      2.396
+    ],
+    [
+      "desk",
+      2.382
+    ],
+    [
+      "information",
+      2.345
+    ],
+    [
+      "password",
+      2.341
+    ],
+    [
+      "contact",
+      2.323
+    ],
+    [
+      "we",
+      2.317
+    ],
+    [
+      "access",
+      2.314
+    ],
+    [
+      "ug",
+      2.314
+    ],
+    [
+      "mail",
+      2.279
+    ]
+  ],
+  "top_legit_tokens": [
+    [
+      "http",
+      -6.602
+    ],
+    [
+      "2002",
+      -5.257
+    ],
+    [
+      "www",
+      -4.649
+    ],
+    [
+      "com",
+      -4.155
+    ],
+    [
+      "that",
+      -3.633
+    ],
+    [
+      "url",
+      -3.473
+    ],
+    [
+      "list",
+      -3.393
+    ],
+    [
+      "the",
+      -3.363
+    ],
+    [
+      "mailman",
+      -3.008
+    ],
+    [
+      "net",
+      -2.991
+    ],
+    [
+      "listinfo",
+      -2.987
+    ],
+    [
+      "newsisfree",
+      -2.854
+    ],
+    [
+      "it",
+      -2.808
+    ],
+    [
+      "they",
+      -2.745
+    ],
+    [
+      "but",
+      -2.672
+    ],
+    [
+      "linux",
+      -2.65
+    ],
+    [
+      "wrote",
+      -2.508
+    ],
+    [
+      "of",
+      -2.448
+    ],
+    [
+      "fork",
+      -2.418
+    ],
+    [
+      "ie",
+      -2.396
+    ],
+    [
+      "there",
+      -2.328
+    ],
+    [
+      "re",
+      -2.301
+    ],
+    [
+      "spamassassin",
+      -2.271
+    ],
+    [
+      "lists",
+      -2.263
+    ],
+    [
+      "my",
+      -2.235
+    ],
+    [
+      "mailing",
+      -2.219
+    ],
+    [
+      "at",
+      -2.154
+    ],
+    [
+      "date",
+      -2.132
+    ],
+    [
+      "xent",
+      -2.1
+    ],
+    [
+      "09",
+      -2.046
+    ],
+    [
+      "so",
+      -2.025
+    ],
+    [
+      "perl",
+      -1.997
+    ],
+    [
+      "supplied",
+      -1.946
+    ],
+    [
+      "ilug",
+      -1.937
+    ],
+    [
+      "users",
+      -1.871
+    ],
+    [
+      "rpm",
+      -1.822
+    ],
+    [
+      "just",
+      -1.799
+    ],
+    [
+      "_______________________________________________",
+      -1.776
+    ],
+    [
+      "out",
+      -1.758
+    ],
+    [
+      "in",
+      -1.736
+    ]
+  ],
+  "artifact_tokens_removed": [
+    "monkey",
+    "spamassassin",
+    "http",
+    "www"
+  ],
+  "before": [
+    {
+      "method": "majority",
+      "precision_mean": NaN,
+      "precision_sd": NaN,
+      "recall_mean": 0.0,
+      "recall_sd": 0.0,
+      "f1_mean": 0.0,
+      "f1_sd": 0.0,
+      "fpr_mean": 0.0,
+      "fpr_sd": 0.0,
+      "prec_at_5pct": NaN
+    },
+    {
+      "method": "rules",
+      "precision_mean": 0.825375832605063,
+      "precision_sd": 0.02806241950138263,
+      "recall_mean": 0.4950877192982456,
+      "recall_sd": 0.020084973892424206,
+      "f1_mean": 0.6187847800190382,
+      "f1_sd": 0.021523487881101384,
+      "fpr_mean": 0.0370049504950495,
+      "fpr_sd": 0.006455974065036946,
+      "prec_at_5pct": 0.41319917236070375
+    },
+    {
+      "method": "logreg",
+      "precision_mean": 1.0,
+      "precision_sd": 0.0,
+      "recall_mean": 0.9898245614035087,
+      "recall_sd": 0.00480814147160106,
+      "f1_mean": 0.9948809826458602,
+      "f1_sd": 0.0024282625168281858,
+      "fpr_mean": 0.0,
+      "fpr_sd": 0.0,
+      "prec_at_5pct": 1.0
+    }
+  ],
+  "after": [
+    {
+      "method": "majority",
+      "precision_mean": NaN,
+      "precision_sd": NaN,
+      "recall_mean": 0.0,
+      "recall_sd": 0.0,
+      "f1_mean": 0.0,
+      "f1_sd": 0.0,
+      "fpr_mean": 0.0,
+      "fpr_sd": 0.0,
+      "prec_at_5pct": NaN
+    },
+    {
+      "method": "rules",
+      "precision_mean": 0.825375832605063,
+      "precision_sd": 0.02806241950138263,
+      "recall_mean": 0.4950877192982456,
+      "recall_sd": 0.020084973892424206,
+      "f1_mean": 0.6187847800190382,
+      "f1_sd": 0.021523487881101384,
+      "fpr_mean": 0.0370049504950495,
+      "fpr_sd": 0.006455974065036946,
+      "prec_at_5pct": 0.41319917236070375
+    },
+    {
+      "method": "logreg",
+      "precision_mean": 0.9996466431095407,
+      "precision_sd": 0.00111741260076622,
+      "recall_mean": 0.9891228070175438,
+      "recall_sd": 0.0038614208232091766,
+      "f1_mean": 0.9943531329376517,
+      "f1_sd": 0.0020089949114938874,
+      "fpr_mean": 0.00012376237623762376,
+      "fpr_sd": 0.00039137099754559153,
+      "prec_at_5pct": 0.9976282943823207
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "_note": "Procedure step 8, second round. Written after reading the top 40 tokens on each side from the features stage (seed 0), grouped by the categories the procedure names. Topic words (linux, perl, rpm, paypal, bank) are content, not artifacts, so they stay.",
+  "corpus_names": ["jose", "monkey", "nazario", "spamassassin"],
+  "dates": ["date"],
+  "year_regex": "\\b(19[89]\\d|20[0-2]\\d)\\b",
+  "header_and_link_remnants": ["utf", "http", "https", "www", "url", "com", "net", "org", "re", "wrote"],
+  "mailing_list_markers": ["mailman", "listinfo", "list", "lists", "mailing", "users", "newsisfree", "xent", "ilug", "fork", "sourceforge", "exmh", "supplied"],
+  "underscore_lines": "_{5,}"
+}

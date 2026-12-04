@@ -1,0 +1,31 @@
+{
+  "_source": "Indicators 2-5 operationalize Language and Content cues from Dawkins and Jacobs (2023), NIST Phish Scale User Guide, NIST TN 2276, Appendix B.4. Indicator 1 follows the URL features in Fette et al. (2007). Written from those descriptions before any run on the real data.",
+  "_skipped": {
+    "link_mismatch": "The curated files are plain text with no anchor tags (0 of 5,656 emails), so it can't run. Skipped and logged.",
+    "reply_to": "No Reply-To column. Skipped and logged.",
+    "lack_of_signer_details": "NIST cue, but there's no reliable way to detect a missing signature in plain text with a phrase list. Left out."
+  },
+  "url_shorteners": ["bit.ly", "tinyurl.com", "goo.gl", "ow.ly", "t.co", "is.gd", "buff.ly", "tiny.cc", "rebrand.ly", "cutt.ly", "shorturl.at"],
+  "sensitive_info": [
+    "your password", "your username", "your user name", "login credentials", "login information",
+    "social security number", "credit card number", "card number", "account number", "pin number",
+    "bank account", "billing information", "verify your account", "confirm your account",
+    "update your account", "verify your identity", "confirm your identity", "verify your information",
+    "confirm your information", "update your information"
+  ],
+  "urgency": [
+    "immediately", "urgent", "as soon as possible", "within 24 hours", "within 48 hours",
+    "within 72 hours", "act now", "right away", "expires today", "final notice"
+  ],
+  "threat": [
+    "will be suspended", "has been suspended", "will be closed", "will be terminated",
+    "will be deactivated", "has been locked", "will be locked", "has been limited",
+    "unauthorized access", "unusual activity", "suspicious activity", "legal action",
+    "permanently deleted", "permanently disabled"
+  ],
+  "generic_greeting_regex": "^\\W*(dear\\s+(valued\\s+)?(customer|user|member|client|account\\s+holder|account\\s+owner|sir|madam|sir/madam|sir or madam)|hello\\s+(customer|user|member)|dear\\s+\\w+\\s+(customer|user|member|client))\\b",
+  "generic_greeting_window_chars": 200,
+  "_artifact_note": "monkey and spamassassin are set in advance from Bhuiyan and Bhuiyan (2026). http and www are added because the feasibility check showed the curated files stripped links from phishing bodies but not from legitimate ones. Add others only after reading the top-weighted tokens (procedure step 8), and log each one.",
+  "artifact_tokens": ["monkey", "spamassassin", "http", "www"],
+  "near_dup_cutoff": 0.95
+}
