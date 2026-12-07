@@ -1,0 +1,73 @@
+Git history of the original project repository (exported because the files were uploaded to GitHub through the website, which creates new commits).
+
+commit e40849a7e97077cb4ad3ace84eeed74b9fa2f529
+Date:   2026-12-07 14:41:39 -0500
+
+    Add the script that draws the label-check sample
+
+
+ label_check_sample.py | 15 +++++++++++++++
+ 1 file changed, 15 insertions(+)
+commit a7669861a956d475075caf927701b3a38745617e
+Date:   2026-12-07 14:41:26 -0500
+
+    Label check: 50 emails per class, seed 0, verdicts by David
+
+
+ results/label_check.csv | 101 ++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 101 insertions(+)
+commit afb73633cd3854dbcfce8f9d22de2f182208adb9
+Date:   2026-12-06 18:31:48 -0500
+
+    Error analysis: collect misclassified emails, sample, and record the cause for each
+
+
+ error_analysis.py          |  60 ++++++++++++++++++++++++
+ results/error_coding.csv   | 114 +++++++++++++++++++++++++++++++++++++++++++++
+ results/error_counts.json  |  35 ++++++++++++++
+ results/error_summary.json |  26 +++++++++++
+ 4 files changed, 235 insertions(+)
+commit 3a8d1fdc9765f448800a97b6992507a9a9eedebc
+Date:   2026-12-03 19:35:25 -0500
+
+    Add README and logs from the December 3 runs
+
+
+ README.md                        |  20 ++
+ results/artifact_round2_log.json | 575 +++++++++++++++++++++++++++++++++++++++
+ results/dedup_log.json           |  32 +++
+ results/features_log.json        | 473 ++++++++++++++++++++++++++++++++
+ results/inspect_log.json         |  72 +++++
+ results/pilot_log.json           | 115 ++++++++
+ results/rule_feasibility.json    |  36 +++
+ results/run_log_clean.json       | 486 +++++++++++++++++++++++++++++++++
+ results/run_log_raw.json         | 465 +++++++++++++++++++++++++++++++
+ results/summary_clean.csv        |   4 +
+ results/summary_raw.csv          |   4 +
+ 11 files changed, 2282 insertions(+)
+commit 54467f1f54966238231c764235bc45ef624a9b47
+Date:   2026-12-03 14:45:51 -0500
+
+    Fix import path
+
+
+ artifact_check2.py | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+commit a9435907a0f89b129c6e2d9e911ef28ff7cb5887
+Date:   2026-12-03 14:45:48 -0500
+
+    Artifact check round 2 token list, written after reading top tokens
+
+
+ artifact_check2.py   | 39 +++++++++++++++++++++++++++++++++++++++
+ artifact_round2.json |  9 +++++++++
+ 2 files changed, 48 insertions(+)
+commit c57e2bd05638205a54771695414a4d64ecc1fedf
+Date:   2026-12-03 14:41:06 -0500
+
+    Freeze rule list (NIST Phish Scale cues) and pipeline before any run on real data
+
+
+ phishing_comparison.py | 361 +++++++++++++++++++++++++++++++++++++++++++++++++
+ rules.json             |  31 +++++
+ 2 files changed, 392 insertions(+)
