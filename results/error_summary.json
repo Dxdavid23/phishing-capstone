@@ -1,0 +1,26 @@
+{
+  "lr_fn": {
+    "LR: not in English": 4,
+    "LR: almost no text or a broken body": 3,
+    "LR: label looks wrong or doubtful": 3,
+    "LR: lure that reads like ordinary business or marketing mail": 2,
+    "LR: sextortion scam, not a credential lure": 1
+  },
+  "rule_fn": {
+    "MISS: mailbox/quota/pending-mail lure in other wording": 20,
+    "MISS: file-share, invoice or delivery lure": 9,
+    "MISS: cue present but missed (spelling, spacing, position, hidden characters)": 8,
+    "MISS: not in English or garbled encoding": 7,
+    "MISS: account or service notice in other wording": 5,
+    "MISS: almost no text": 1
+  },
+  "rule_fp": {
+    "FP: urgency word in ordinary prose (news, discussion)": 29,
+    "FP: threat phrase in news or discussion": 6,
+    "FP: sensitive-info phrase in tech help or news": 5,
+    "FP: IP address or short link in a legitimate newsletter": 3,
+    "FP: urgency word in a signature line": 3,
+    "FP: urgency word in legal or license boilerplate": 2,
+    "FP: 'urgent' as a mail-client folder name": 2
+  }
+}

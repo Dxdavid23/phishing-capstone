@@ -1,0 +1,114 @@
+kind,row,source,splits_wrong,ip_or_short_url,sensitive_info,urgency,threat,generic_greeting,cause
+rule_fp,1428,spamassassin,1,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,1589,spamassassin,1,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,1590,spamassassin,3,1,0,0,0,0,FP: IP address or short link in a legitimate newsletter
+rule_fp,1601,spamassassin,2,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,1671,spamassassin,4,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,1695,spamassassin,3,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,1722,spamassassin,3,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,1856,spamassassin,2,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,1993,spamassassin,1,0,0,0,1,0,FP: threat phrase in news or discussion
+rule_fp,2132,spamassassin,2,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,2153,spamassassin,3,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,2213,spamassassin,2,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,2342,spamassassin,1,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,2585,spamassassin,5,0,0,1,0,0,FP: urgency word in a signature line
+rule_fp,2642,spamassassin,2,0,0,1,0,0,FP: urgency word in a signature line
+rule_fp,2665,spamassassin,2,0,0,1,0,0,FP: urgency word in a signature line
+rule_fp,3035,spamassassin,2,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,3047,spamassassin,1,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,3279,spamassassin,1,0,1,0,0,0,FP: sensitive-info phrase in tech help or news
+rule_fp,3404,spamassassin,4,0,0,1,0,0,FP: urgency word in legal or license boilerplate
+rule_fp,3559,spamassassin,1,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,3743,spamassassin,2,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,3799,spamassassin,3,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,3835,spamassassin,3,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,3870,spamassassin,3,0,0,1,0,0,FP: 'urgent' as a mail-client folder name
+rule_fp,3872,spamassassin,5,0,0,1,0,0,FP: 'urgent' as a mail-client folder name
+rule_fp,3933,spamassassin,1,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,3936,spamassassin,1,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,3942,spamassassin,2,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,3947,spamassassin,1,0,0,1,0,0,FP: urgency word in legal or license boilerplate
+rule_fp,3995,spamassassin,2,0,1,0,0,0,FP: sensitive-info phrase in tech help or news
+rule_fp,4479,spamassassin,2,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,4498,spamassassin,1,0,0,0,1,0,FP: threat phrase in news or discussion
+rule_fp,4499,spamassassin,4,0,0,0,1,0,FP: threat phrase in news or discussion
+rule_fp,4501,spamassassin,1,0,0,0,1,0,FP: threat phrase in news or discussion
+rule_fp,4812,spamassassin,2,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,4827,spamassassin,2,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,4858,spamassassin,3,0,1,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,5151,spamassassin,3,0,0,0,1,0,FP: threat phrase in news or discussion
+rule_fp,5217,spamassassin,2,0,0,0,1,0,FP: threat phrase in news or discussion
+rule_fp,5303,spamassassin,1,0,1,0,0,0,FP: sensitive-info phrase in tech help or news
+rule_fp,5332,spamassassin,2,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,5351,spamassassin,2,0,1,0,0,0,FP: sensitive-info phrase in tech help or news
+rule_fp,5359,spamassassin,1,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,5393,spamassassin,2,0,1,0,0,0,FP: sensitive-info phrase in tech help or news
+rule_fp,5416,spamassassin,1,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,5428,spamassassin,2,1,0,0,0,0,FP: IP address or short link in a legitimate newsletter
+rule_fp,5437,spamassassin,4,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,5438,spamassassin,3,0,0,1,0,0,"FP: urgency word in ordinary prose (news, discussion)"
+rule_fp,5462,spamassassin,3,1,0,0,0,0,FP: IP address or short link in a legitimate newsletter
+rule_fn,100,nazario,3,0,0,0,0,0,MISS: almost no text
+rule_fn,101,nazario,1,0,0,0,0,0,"MISS: file-share, invoice or delivery lure"
+rule_fn,124,nazario,2,0,0,0,0,0,"MISS: file-share, invoice or delivery lure"
+rule_fn,155,nazario,1,0,0,0,0,0,"MISS: file-share, invoice or delivery lure"
+rule_fn,180,nazario,2,0,0,0,0,0,"MISS: cue present but missed (spelling, spacing, position, hidden characters)"
+rule_fn,203,nazario,2,0,0,0,0,0,"MISS: cue present but missed (spelling, spacing, position, hidden characters)"
+rule_fn,269,nazario,1,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,367,nazario,1,0,0,0,0,0,MISS: not in English or garbled encoding
+rule_fn,388,nazario,2,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,391,nazario,2,0,0,0,0,0,"MISS: cue present but missed (spelling, spacing, position, hidden characters)"
+rule_fn,433,nazario,1,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,438,nazario,3,0,0,0,0,0,MISS: account or service notice in other wording
+rule_fn,560,nazario,1,0,0,0,0,0,"MISS: cue present but missed (spelling, spacing, position, hidden characters)"
+rule_fn,570,nazario,1,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,600,nazario,1,0,0,0,0,0,"MISS: cue present but missed (spelling, spacing, position, hidden characters)"
+rule_fn,656,nazario,3,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,673,nazario,1,0,0,0,0,0,"MISS: file-share, invoice or delivery lure"
+rule_fn,694,nazario,2,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,728,nazario,1,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,760,nazario,1,0,0,0,0,0,"MISS: file-share, invoice or delivery lure"
+rule_fn,776,nazario,1,0,0,0,0,0,"MISS: cue present but missed (spelling, spacing, position, hidden characters)"
+rule_fn,821,nazario,4,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,854,nazario,5,0,0,0,0,0,MISS: account or service notice in other wording
+rule_fn,906,nazario,3,0,0,0,0,0,"MISS: file-share, invoice or delivery lure"
+rule_fn,911,nazario,1,0,0,0,0,0,MISS: not in English or garbled encoding
+rule_fn,928,nazario,2,0,0,0,0,0,MISS: account or service notice in other wording
+rule_fn,971,nazario,3,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,1001,nazario,4,0,0,0,0,0,"MISS: file-share, invoice or delivery lure"
+rule_fn,1009,nazario,1,0,0,0,0,0,MISS: account or service notice in other wording
+rule_fn,1014,nazario,1,0,0,0,0,0,MISS: not in English or garbled encoding
+rule_fn,1049,nazario,2,0,0,0,0,0,"MISS: cue present but missed (spelling, spacing, position, hidden characters)"
+rule_fn,1066,nazario,2,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,1135,nazario,2,0,0,0,0,0,"MISS: file-share, invoice or delivery lure"
+rule_fn,1136,nazario,1,0,0,0,0,0,MISS: account or service notice in other wording
+rule_fn,1140,nazario,4,0,0,0,0,0,MISS: not in English or garbled encoding
+rule_fn,1142,nazario,3,0,0,0,0,0,MISS: not in English or garbled encoding
+rule_fn,1156,nazario,5,0,0,0,0,0,MISS: not in English or garbled encoding
+rule_fn,1171,nazario,2,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,1210,nazario,3,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,1216,nazario,3,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,1245,nazario,3,0,0,0,0,0,"MISS: file-share, invoice or delivery lure"
+rule_fn,1266,nazario,3,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,1269,nazario,2,0,0,0,0,0,MISS: not in English or garbled encoding
+rule_fn,1277,nazario,2,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,1328,nazario,3,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,1336,nazario,3,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,1338,nazario,1,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,1364,nazario,2,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+rule_fn,1367,nazario,2,0,0,0,0,0,"MISS: cue present but missed (spelling, spacing, position, hidden characters)"
+rule_fn,1413,nazario,3,0,0,0,0,0,MISS: mailbox/quota/pending-mail lure in other wording
+lr_fn,34,nazario,1,0,0,0,0,0,LR: lure that reads like ordinary business or marketing mail
+lr_fn,43,nazario,2,0,0,0,0,0,LR: almost no text or a broken body
+lr_fn,59,nazario,2,0,0,0,0,0,LR: label looks wrong or doubtful
+lr_fn,162,nazario,1,0,0,0,0,0,LR: not in English
+lr_fn,367,nazario,1,0,0,0,0,0,LR: not in English
+lr_fn,478,nazario,5,0,1,1,0,0,LR: almost no text or a broken body
+lr_fn,495,nazario,2,0,0,0,0,0,LR: almost no text or a broken body
+lr_fn,578,nazario,2,0,0,0,0,0,LR: label looks wrong or doubtful
+lr_fn,622,nazario,1,0,0,0,0,0,LR: lure that reads like ordinary business or marketing mail
+lr_fn,664,nazario,3,0,0,0,0,0,LR: not in English
+lr_fn,870,nazario,4,0,0,1,0,0,"LR: sextortion scam, not a credential lure"
+lr_fn,1075,nazario,1,0,0,0,0,0,LR: not in English
+lr_fn,1355,nazario,4,0,0,0,0,0,LR: label looks wrong or doubtful
