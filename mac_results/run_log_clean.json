@@ -41,7 +41,7 @@
     "platform": "macOS-15.6.1-arm64-arm-64bit",
     "git_commit": "not a git repo",
     "rules_json_sha256": "a494f09c06fcdb8240643c469cff8c3ef88b9b906f9cd32f0837a6e49f11b2bc",
-    "time_utc": "2026-12-04T01:04:11+00:00"
+    "time_utc": "2026-12-08T03:33:28+00:00"
   },
   "dedup": {
     "exact_definition": "same subject + body after lowercasing and collapsing whitespace",

@@ -1,0 +1,72 @@
+{
+  "files": {
+    "Nazario.csv": "b8fbc4158fbdfaff1ed98584c43d72e283c6352d7ade4d457d34c1d79488d184",
+    "SpamAssasin.csv": "3bfe8f8abff89f69a98456be50413c2fcb20a476141116dd84ee1507b980c00e"
+  },
+  "nazario_rows": 1565,
+  "nazario_labels": {
+    "1": 1565
+  },
+  "spamassassin_rows": 5809,
+  "spamassassin_labels": {
+    "0": 4091,
+    "1": 1718
+  },
+  "columns_nazario": [
+    "sender",
+    "receiver",
+    "date",
+    "subject",
+    "body",
+    "urls",
+    "label",
+    "source"
+  ],
+  "columns_spamassassin": [
+    "sender",
+    "receiver",
+    "date",
+    "subject",
+    "body",
+    "label",
+    "urls",
+    "source"
+  ],
+  "versions": {
+    "python": "3.12.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "platform": "macOS-15.6.1-arm64-arm-64bit",
+    "git_commit": "not a git repo",
+    "rules_json_sha256": "a494f09c06fcdb8240643c469cff8c3ef88b9b906f9cd32f0837a6e49f11b2bc",
+    "time_utc": "2026-12-08T03:33:13+00:00"
+  },
+  "combined": {
+    "0": 4091,
+    "1": 1565
+  },
+  "combined_total": 5656,
+  "empty_text": 0,
+  "urls_column_values": {
+    "1": 5029,
+    "0": 627
+  },
+  "exact_dups_subject_body": {
+    "1": 13,
+    "0": 1
+  },
+  "exact_dups_body_only": {
+    "1": 38,
+    "0": 1
+  },
+  "near_dup_distribution": {
+    "0.99": 92,
+    "0.95": 321,
+    "0.9": 606,
+    "0.85": 809,
+    "0.8": 1053,
+    "0.7": 1576
+  }
+}

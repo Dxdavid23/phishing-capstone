@@ -1,0 +1,32 @@
+{
+  "exact_definition": "same subject + body after lowercasing and collapsing whitespace",
+  "exact_removed": {
+    "1": 13,
+    "0": 1
+  },
+  "near_cutoff": 0.95,
+  "near_removed": {
+    "1": 126,
+    "0": 52
+  },
+  "near_pairs_with_different_labels": 0,
+  "before": {
+    "0": 4091,
+    "1": 1565
+  },
+  "after": {
+    "0": 4038,
+    "1": 1426
+  },
+  "versions": {
+    "python": "3.12.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "platform": "macOS-15.6.1-arm64-arm-64bit",
+    "git_commit": "not a git repo",
+    "rules_json_sha256": "a494f09c06fcdb8240643c469cff8c3ef88b9b906f9cd32f0837a6e49f11b2bc",
+    "time_utc": "2026-12-08T03:33:19+00:00"
+  }
+}

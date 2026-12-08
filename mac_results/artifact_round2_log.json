@@ -1,0 +1,575 @@
+{
+  "removed": {
+    "_note": "Procedure step 8, second round. Written after reading the top 40 tokens on each side from the features stage (seed 0), grouped by the categories the procedure names. Topic words (linux, perl, rpm, paypal, bank) are content, not artifacts, so they stay.",
+    "corpus_names": [
+      "jose",
+      "monkey",
+      "nazario",
+      "spamassassin"
+    ],
+    "dates": [
+      "date"
+    ],
+    "year_regex": "\\b(19[89]\\d|20[0-2]\\d)\\b",
+    "header_and_link_remnants": [
+      "utf",
+      "http",
+      "https",
+      "www",
+      "url",
+      "com",
+      "net",
+      "org",
+      "re",
+      "wrote"
+    ],
+    "mailing_list_markers": [
+      "mailman",
+      "listinfo",
+      "list",
+      "lists",
+      "mailing",
+      "users",
+      "newsisfree",
+      "xent",
+      "ilug",
+      "fork",
+      "sourceforge",
+      "exmh",
+      "supplied"
+    ],
+    "underscore_lines": "_{5,}"
+  },
+  "summary": [
+    {
+      "method": "majority",
+      "precision_mean": NaN,
+      "precision_sd": NaN,
+      "recall_mean": 0.0,
+      "recall_sd": 0.0,
+      "f1_mean": 0.0,
+      "f1_sd": 0.0,
+      "fpr_mean": 0.0,
+      "fpr_sd": 0.0,
+      "prec_at_5pct": NaN
+    },
+    {
+      "method": "rules",
+      "precision_mean": 0.825375832605063,
+      "precision_sd": 0.02806241950138263,
+      "recall_mean": 0.4950877192982456,
+      "recall_sd": 0.020084973892424206,
+      "f1_mean": 0.6187847800190382,
+      "f1_sd": 0.021523487881101384,
+      "fpr_mean": 0.0370049504950495,
+      "fpr_sd": 0.006455974065036946,
+      "prec_at_5pct": 0.41319917236070375
+    },
+    {
+      "method": "logreg",
+      "precision_mean": 0.9968110077971108,
+      "precision_sd": 0.00310146372021792,
+      "recall_mean": 0.9821052631578947,
+      "recall_sd": 0.0045146804831856496,
+      "f1_mean": 0.9893929318832642,
+      "f1_sd": 0.0018772222106010442,
+      "fpr_mean": 0.001113861386138614,
+      "fpr_sd": 0.001083657222488754,
+      "prec_at_5pct": 0.9789055834953234
+    }
+  ],
+  "splits": [
+    {
+      "seed": 0,
+      "n_train": 4371,
+      "n_test": 1093,
+      "C": 10,
+      "rule_threshold": 1,
+      "logreg": {
+        "tp": 278,
+        "fp": 0,
+        "fn": 7,
+        "tn": 808,
+        "precision": 1.0,
+        "recall": 0.9754385964912281,
+        "f1": 0.9875666074600356,
+        "fpr": 0.0
+      },
+      "rules": {
+        "tp": 142,
+        "fp": 24,
+        "fn": 143,
+        "tn": 784,
+        "precision": 0.8554216867469879,
+        "recall": 0.4982456140350877,
+        "f1": 0.6297117516629712,
+        "fpr": 0.0297029702970297
+      },
+      "majority": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 285,
+        "tn": 808,
+        "precision": NaN,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0
+      },
+      "discordant": {
+        "only_logreg_right": 162,
+        "only_rules_right": 2
+      }
+    },
+    {
+      "seed": 1,
+      "n_train": 4371,
+      "n_test": 1093,
+      "C": 10,
+      "rule_threshold": 1,
+      "logreg": {
+        "tp": 279,
+        "fp": 0,
+        "fn": 6,
+        "tn": 808,
+        "precision": 1.0,
+        "recall": 0.9789473684210527,
+        "f1": 0.9893617021276596,
+        "fpr": 0.0
+      },
+      "rules": {
+        "tp": 139,
+        "fp": 33,
+        "fn": 146,
+        "tn": 775,
+        "precision": 0.8081395348837209,
+        "recall": 0.48771929824561405,
+        "f1": 0.6083150984682714,
+        "fpr": 0.04084158415841584
+      },
+      "majority": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 285,
+        "tn": 808,
+        "precision": NaN,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0
+      },
+      "discordant": {
+        "only_logreg_right": 174,
+        "only_rules_right": 1
+      }
+    },
+    {
+      "seed": 2,
+      "n_train": 4371,
+      "n_test": 1093,
+      "C": 100,
+      "rule_threshold": 1,
+      "logreg": {
+        "tp": 280,
+        "fp": 2,
+        "fn": 5,
+        "tn": 806,
+        "precision": 0.9929078014184397,
+        "recall": 0.9824561403508771,
+        "f1": 0.9876543209876543,
+        "fpr": 0.0024752475247524753
+      },
+      "rules": {
+        "tp": 133,
+        "fp": 29,
+        "fn": 152,
+        "tn": 779,
+        "precision": 0.8209876543209876,
+        "recall": 0.4666666666666667,
+        "f1": 0.5950782997762863,
+        "fpr": 0.03589108910891089
+      },
+      "majority": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 285,
+        "tn": 808,
+        "precision": NaN,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0
+      },
+      "discordant": {
+        "only_logreg_right": 178,
+        "only_rules_right": 4
+      }
+    },
+    {
+      "seed": 3,
+      "n_train": 4371,
+      "n_test": 1093,
+      "C": 100,
+      "rule_threshold": 1,
+      "logreg": {
+        "tp": 280,
+        "fp": 2,
+        "fn": 5,
+        "tn": 806,
+        "precision": 0.9929078014184397,
+        "recall": 0.9824561403508771,
+        "f1": 0.9876543209876543,
+        "fpr": 0.0024752475247524753
+      },
+      "rules": {
+        "tp": 138,
+        "fp": 26,
+        "fn": 147,
+        "tn": 782,
+        "precision": 0.8414634146341463,
+        "recall": 0.4842105263157895,
+        "f1": 0.6146993318485523,
+        "fpr": 0.03217821782178218
+      },
+      "majority": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 285,
+        "tn": 808,
+        "precision": NaN,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0
+      },
+      "discordant": {
+        "only_logreg_right": 169,
+        "only_rules_right": 3
+      }
+    },
+    {
+      "seed": 4,
+      "n_train": 4371,
+      "n_test": 1093,
+      "C": 100,
+      "rule_threshold": 1,
+      "logreg": {
+        "tp": 282,
+        "fp": 1,
+        "fn": 3,
+        "tn": 807,
+        "precision": 0.9964664310954063,
+        "recall": 0.9894736842105263,
+        "f1": 0.9929577464788732,
+        "fpr": 0.0012376237623762376
+      },
+      "rules": {
+        "tp": 144,
+        "fp": 26,
+        "fn": 141,
+        "tn": 782,
+        "precision": 0.8470588235294118,
+        "recall": 0.5052631578947369,
+        "f1": 0.6329670329670329,
+        "fpr": 0.03217821782178218
+      },
+      "majority": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 285,
+        "tn": 808,
+        "precision": NaN,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0
+      },
+      "discordant": {
+        "only_logreg_right": 165,
+        "only_rules_right": 2
+      }
+    },
+    {
+      "seed": 5,
+      "n_train": 4371,
+      "n_test": 1093,
+      "C": 100,
+      "rule_threshold": 1,
+      "logreg": {
+        "tp": 280,
+        "fp": 1,
+        "fn": 5,
+        "tn": 807,
+        "precision": 0.99644128113879,
+        "recall": 0.9824561403508771,
+        "f1": 0.9893992932862191,
+        "fpr": 0.0012376237623762376
+      },
+      "rules": {
+        "tp": 144,
+        "fp": 27,
+        "fn": 141,
+        "tn": 781,
+        "precision": 0.8421052631578947,
+        "recall": 0.5052631578947369,
+        "f1": 0.631578947368421,
+        "fpr": 0.03341584158415842
+      },
+      "majority": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 285,
+        "tn": 808,
+        "precision": NaN,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0
+      },
+      "discordant": {
+        "only_logreg_right": 163,
+        "only_rules_right": 1
+      }
+    },
+    {
+      "seed": 6,
+      "n_train": 4371,
+      "n_test": 1093,
+      "C": 100,
+      "rule_threshold": 1,
+      "logreg": {
+        "tp": 280,
+        "fp": 0,
+        "fn": 5,
+        "tn": 808,
+        "precision": 1.0,
+        "recall": 0.9824561403508771,
+        "f1": 0.9911504424778761,
+        "fpr": 0.0
+      },
+      "rules": {
+        "tp": 154,
+        "fp": 25,
+        "fn": 131,
+        "tn": 783,
+        "precision": 0.8603351955307262,
+        "recall": 0.5403508771929825,
+        "f1": 0.6637931034482759,
+        "fpr": 0.03094059405940594
+      },
+      "majority": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 285,
+        "tn": 808,
+        "precision": NaN,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0
+      },
+      "discordant": {
+        "only_logreg_right": 151,
+        "only_rules_right": 0
+      }
+    },
+    {
+      "seed": 7,
+      "n_train": 4371,
+      "n_test": 1093,
+      "C": 100,
+      "rule_threshold": 1,
+      "logreg": {
+        "tp": 281,
+        "fp": 1,
+        "fn": 4,
+        "tn": 807,
+        "precision": 0.9964539007092199,
+        "recall": 0.9859649122807017,
+        "f1": 0.9911816578483245,
+        "fpr": 0.0012376237623762376
+      },
+      "rules": {
+        "tp": 142,
+        "fp": 34,
+        "fn": 143,
+        "tn": 774,
+        "precision": 0.8068181818181818,
+        "recall": 0.4982456140350877,
+        "f1": 0.6160520607375272,
+        "fpr": 0.04207920792079208
+      },
+      "majority": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 285,
+        "tn": 808,
+        "precision": NaN,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0
+      },
+      "discordant": {
+        "only_logreg_right": 175,
+        "only_rules_right": 3
+      }
+    },
+    {
+      "seed": 8,
+      "n_train": 4371,
+      "n_test": 1093,
+      "C": 100,
+      "rule_threshold": 1,
+      "logreg": {
+        "tp": 281,
+        "fp": 2,
+        "fn": 4,
+        "tn": 806,
+        "precision": 0.9929328621908127,
+        "recall": 0.9859649122807017,
+        "f1": 0.9894366197183099,
+        "fpr": 0.0024752475247524753
+      },
+      "rules": {
+        "tp": 139,
+        "fp": 36,
+        "fn": 146,
+        "tn": 772,
+        "precision": 0.7942857142857143,
+        "recall": 0.48771929824561405,
+        "f1": 0.6043478260869565,
+        "fpr": 0.04455445544554455
+      },
+      "majority": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 285,
+        "tn": 808,
+        "precision": NaN,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0
+      },
+      "discordant": {
+        "only_logreg_right": 177,
+        "only_rules_right": 1
+      }
+    },
+    {
+      "seed": 9,
+      "n_train": 4371,
+      "n_test": 1093,
+      "C": 10,
+      "rule_threshold": 1,
+      "logreg": {
+        "tp": 278,
+        "fp": 0,
+        "fn": 7,
+        "tn": 808,
+        "precision": 1.0,
+        "recall": 0.9754385964912281,
+        "f1": 0.9875666074600356,
+        "fpr": 0.0
+      },
+      "rules": {
+        "tp": 136,
+        "fp": 39,
+        "fn": 149,
+        "tn": 769,
+        "precision": 0.7771428571428571,
+        "recall": 0.47719298245614034,
+        "f1": 0.591304347826087,
+        "fpr": 0.04826732673267327
+      },
+      "majority": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 285,
+        "tn": 808,
+        "precision": NaN,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0
+      },
+      "discordant": {
+        "only_logreg_right": 182,
+        "only_rules_right": 1
+      }
+    }
+  ],
+  "mcnemar_seed0": {
+    "b_only_logreg_right": 162,
+    "c_only_rules_right": 2,
+    "exact": false,
+    "statistic": 154.15243902439025,
+    "p_value": 2.144939405532222e-35
+  },
+  "top_phishing": [
+    "your",
+    "account",
+    "please",
+    "dear",
+    "update",
+    "email",
+    "view",
+    "below",
+    "document",
+    "payment",
+    "paypal",
+    "password",
+    "notification",
+    "emails",
+    "our",
+    "service",
+    "you",
+    "confirm",
+    "important",
+    "de",
+    "kindly",
+    "mailbox",
+    "mail",
+    "en",
+    "bank",
+    "upgrade",
+    "access",
+    "we",
+    "customer",
+    "regards"
+  ],
+  "top_legit": [
+    "the",
+    "that",
+    "linux",
+    "1440",
+    "09",
+    "of",
+    "rpm",
+    "ie",
+    "it",
+    "but",
+    "they",
+    "215",
+    "there",
+    "00",
+    "my",
+    "10",
+    "01",
+    "at",
+    "redhat",
+    "perl",
+    "sf",
+    "so",
+    "when",
+    "on",
+    "not",
+    "razor",
+    "just",
+    "html",
+    "how",
+    "up"
+  ],
+  "versions": {
+    "python": "3.12.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "platform": "macOS-15.6.1-arm64-arm-64bit",
+    "git_commit": "not a git repo",
+    "rules_json_sha256": "a494f09c06fcdb8240643c469cff8c3ef88b9b906f9cd32f0837a6e49f11b2bc",
+    "time_utc": "2026-12-08T03:36:29+00:00"
+  }
+}

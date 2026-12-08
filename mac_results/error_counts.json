@@ -1,0 +1,35 @@
+{
+  "rule_fp": {
+    "distinct_emails": 130,
+    "split_errors": 299
+  },
+  "rule_fn": {
+    "distinct_emails": 660,
+    "split_errors": 1439
+  },
+  "lr_fp": {
+    "distinct_emails": 0,
+    "split_errors": 0
+  },
+  "lr_fn": {
+    "distinct_emails": 13,
+    "split_errors": 29
+  },
+  "sampled": {
+    "rule_fp": 50,
+    "rule_fn": 50,
+    "lr_fn": 13,
+    "lr_fp": 0
+  },
+  "versions": {
+    "python": "3.12.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "platform": "macOS-15.6.1-arm64-arm-64bit",
+    "git_commit": "not a git repo",
+    "rules_json_sha256": "a494f09c06fcdb8240643c469cff8c3ef88b9b906f9cd32f0837a6e49f11b2bc",
+    "time_utc": "2026-12-08T03:37:05+00:00"
+  }
+}
